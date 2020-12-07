@@ -10,16 +10,16 @@
     "package.json"
   ],
   "scripts": {
-    "dev": "docz dev",
-    "build": "docz build",
-    "build-typedoc": "node scripts/compile-typedoc.js"
+    "dev": "node init && docz dev",
+    "build": "node init && docz build",
+    "build-typedoc": "node init && node scripts/compile-typedoc.js"
   },
   "dependencies": {
     "@emotion/core": "^10.0.14",
     "@emotion/styled": "^10.0.14",
     "@mdx-js/mdx": "^1.6.16",
     "@typescript-eslint/parser": "^4.6.0",
-    "chonky": "^2.0.3",
+    "chonky": "^2.0.5",
     "chonky-icon-fontawesome": "^2.0.1",
     "docz": "latest",
     "noty": "^3.2.0-beta",

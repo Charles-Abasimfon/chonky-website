@@ -5,3 +5,4 @@
 # Node
 build/
 node_modules/
+config.bat
